@@ -1,0 +1,49 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - file: "content/site.json"
+        label: "Homepage / About"
+        name: "site"
+        fields:
+          - { label: "Your Name", name: "name", widget: "string" }
+          - { label: "Tagline (under your name)", name: "tagline", widget: "string" }
+          - { label: "About / Bio", name: "about", widget: "text" }
+          - { label: "Cover Photo", name: "cover_image", widget: "image", required: false, hint: "Big banner image at the top of the homepage" }
+          - { label: "Instagram URL", name: "instagram", widget: "string", required: false }
+          - { label: "Contact Email", name: "email", widget: "string" }
+
+  - name: "projects"
+    label: "Galleries"
+    files:
+      - file: "content/projects.json"
+        label: "All Galleries"
+        name: "projects_file"
+        fields:
+          - label: "Galleries"
+            name: "projects"
+            widget: "list"
+            summary: "{{title}} ({{year}}) — {{fields.images.length}} photos"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Year", name: "year", widget: "number", value_type: "int" }
+              - { label: "Slug (used in the web address, no spaces)", name: "slug", widget: "string" }
+              - label: "Photos"
+                name: "images"
+                widget: "list"
+                required: false
+                field: { label: "Photo", name: "image", widget: "image" }
+              - label: "Videos"
+                name: "videos"
+                widget: "list"
+                required: false
+                field: { label: "Video file", name: "video", widget: "file" }

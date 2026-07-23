@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bernard Owusu - Contact</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<header class="site-header">
+  <a class="logo" href="index.html">Bernard Owusu</a>
+  <nav class="main-nav">
+    <a href="index.html">Work</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="socials">
+    <a data-role="instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+    <a data-role="email" href="#" aria-label="Email">Email</a>
+  </div>
+</header>
+
+<main class="contact-main">
+  <h1>Contact</h1>
+  <form id="contact-form" action="https://formsubmit.co/bernardagy@hotmail.com" method="POST" class="contact-form">
+    <input type="hidden" name="_subject" value="New message from portfolio site">
+    <input type="hidden" name="_captcha" value="false">
+    <label>Name *<input type="text" name="Name" required></label>
+    <label>Email Address *<input type="email" name="Email" required></label>
+    <label>Message *<textarea name="Message" rows="6" required></textarea></label>
+    <button type="submit">Submit</button>
+  </form>
+</main>
+
+<footer class="site-footer">
+  <a href="#top" class="back-to-top">&uarr; Back to top</a>
+  <p>&copy; Bernard Owusu. All rights reserved.</p>
+</footer>
+
+<script src="js/site.js"></script>
+<script>renderContact();</script>
+</body>
+</html>

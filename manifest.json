@@ -1,0 +1,412 @@
+[
+  {
+    "title": "Eygpt",
+    "year": 2026,
+    "slug": "eygpt",
+    "images": [
+      "img/eygpt/01.jpg",
+      "img/eygpt/02.jpg",
+      "img/eygpt/03.jpg",
+      "img/eygpt/04.jpg",
+      "img/eygpt/05.jpg",
+      "img/eygpt/06.jpg",
+      "img/eygpt/07.jpg",
+      "img/eygpt/08.jpg",
+      "img/eygpt/09.jpg",
+      "img/eygpt/10.jpg",
+      "img/eygpt/11.jpg",
+      "img/eygpt/12.jpg"
+    ]
+  },
+  {
+    "title": "Eliana",
+    "year": 2026,
+    "slug": "eliana",
+    "images": []
+  },
+  {
+    "title": "DAZED MAGAZINE",
+    "year": 2025,
+    "slug": "dazed-magazine",
+    "images": [
+      "img/dazed-magazine/01.jpg",
+      "img/dazed-magazine/02.jpg",
+      "img/dazed-magazine/03.jpg",
+      "img/dazed-magazine/04.jpg",
+      "img/dazed-magazine/05.jpg",
+      "img/dazed-magazine/06.jpg",
+      "img/dazed-magazine/07.jpg",
+      "img/dazed-magazine/08.jpg",
+      "img/dazed-magazine/09.jpg"
+    ]
+  },
+  {
+    "title": "SeventhStores",
+    "year": 2025,
+    "slug": "seventhstores",
+    "images": [
+      "img/seventhstores/01.jpg",
+      "img/seventhstores/02.jpg",
+      "img/seventhstores/03.jpg",
+      "img/seventhstores/04.jpg",
+      "img/seventhstores/05.jpg",
+      "img/seventhstores/06.jpg",
+      "img/seventhstores/07.jpg",
+      "img/seventhstores/08.jpg",
+      "img/seventhstores/09.jpg",
+      "img/seventhstores/10.jpg",
+      "img/seventhstores/11.jpg",
+      "img/seventhstores/12.jpg"
+    ]
+  },
+  {
+    "title": "Faces",
+    "year": 2024,
+    "slug": "me",
+    "images": [
+      "img/me/01.jpg",
+      "img/me/02.jpg",
+      "img/me/03.jpg",
+      "img/me/04.jpg",
+      "img/me/05.jpg",
+      "img/me/06.jpg",
+      "img/me/07.jpg",
+      "img/me/08.jpg",
+      "img/me/09.jpg",
+      "img/me/10.jpg"
+    ]
+  },
+  {
+    "title": "Gee Lee",
+    "year": 2025,
+    "slug": "gee-lee",
+    "images": [
+      "img/gee-lee/01.jpg",
+      "img/gee-lee/02.jpg",
+      "img/gee-lee/03.jpg",
+      "img/gee-lee/04.jpg",
+      "img/gee-lee/05.jpg",
+      "img/gee-lee/06.jpg",
+      "img/gee-lee/07.jpg",
+      "img/gee-lee/08.jpg",
+      "img/gee-lee/09.jpg",
+      "img/gee-lee/10.jpg",
+      "img/gee-lee/11.jpg",
+      "img/gee-lee/12.jpg",
+      "img/gee-lee/13.jpg",
+      "img/gee-lee/14.jpg",
+      "img/gee-lee/15.jpg",
+      "img/gee-lee/16.jpg",
+      "img/gee-lee/17.jpg",
+      "img/gee-lee/18.jpg"
+    ]
+  },
+  {
+    "title": "Cerrenuci",
+    "year": 2024,
+    "slug": "vh",
+    "images": []
+  },
+  {
+    "title": "Polaroid",
+    "year": 2024,
+    "slug": "polaroid",
+    "images": []
+  },
+  {
+    "title": "Collection :Rest",
+    "year": 2024,
+    "slug": "collection-rest",
+    "images": []
+  },
+  {
+    "title": "Tyiane",
+    "year": 2024,
+    "slug": "idk",
+    "images": [
+      "img/idk/01.jpg",
+      "img/idk/02.jpg",
+      "img/idk/03.jpg",
+      "img/idk/04.jpg",
+      "img/idk/05.jpg",
+      "img/idk/06.jpg",
+      "img/idk/07.jpg",
+      "img/idk/08.jpg",
+      "img/idk/09.jpg",
+      "img/idk/10.jpg",
+      "img/idk/11.jpg",
+      "img/idk/12.jpg"
+    ]
+  },
+  {
+    "title": "Kiera",
+    "year": 2024,
+    "slug": "kiera",
+    "images": [
+      "img/kiera/01.jpg",
+      "img/kiera/02.jpg",
+      "img/kiera/03.jpg",
+      "img/kiera/04.jpg"
+    ]
+  },
+  {
+    "title": "Egypt , Cairo",
+    "year": 2026,
+    "slug": "egypt-cairo",
+    "images": [
+      "img/egypt-cairo/01.jpg",
+      "img/egypt-cairo/02.jpg",
+      "img/egypt-cairo/03.jpg",
+      "img/egypt-cairo/04.jpg",
+      "img/egypt-cairo/05.jpg",
+      "img/egypt-cairo/06.jpg",
+      "img/egypt-cairo/07.jpg",
+      "img/egypt-cairo/08.jpg",
+      "img/egypt-cairo/09.jpg",
+      "img/egypt-cairo/10.jpg",
+      "img/egypt-cairo/11.jpg",
+      "img/egypt-cairo/12.jpg"
+    ]
+  },
+  {
+    "title": "Creative Faces JUL 25",
+    "year": 2025,
+    "slug": "creative-faces-jul-25",
+    "images": [
+      "img/creative-faces-jul-25/01.jpg",
+      "img/creative-faces-jul-25/02.jpg",
+      "img/creative-faces-jul-25/03.jpg",
+      "img/creative-faces-jul-25/04.jpg",
+      "img/creative-faces-jul-25/05.jpg",
+      "img/creative-faces-jul-25/06.jpg",
+      "img/creative-faces-jul-25/07.jpg",
+      "img/creative-faces-jul-25/08.jpg",
+      "img/creative-faces-jul-25/09.jpg",
+      "img/creative-faces-jul-25/10.jpg",
+      "img/creative-faces-jul-25/11.jpg",
+      "img/creative-faces-jul-25/12.jpg"
+    ]
+  },
+  {
+    "title": "Comfort",
+    "year": 2024,
+    "slug": "comfort",
+    "images": [
+      "img/comfort/01.jpg",
+      "img/comfort/02.jpg",
+      "img/comfort/03.jpg",
+      "img/comfort/04.jpg",
+      "img/comfort/05.jpg",
+      "img/comfort/06.jpg",
+      "img/comfort/07.jpg",
+      "img/comfort/08.jpg",
+      "img/comfort/09.jpg",
+      "img/comfort/10.jpg",
+      "img/comfort/11.jpg",
+      "img/comfort/12.jpg"
+    ]
+  },
+  {
+    "title": "Madmove 'Rest'- Photoshoot",
+    "year": 2025,
+    "slug": "madmove-rest-photoshoot",
+    "images": []
+  },
+  {
+    "title": "IonfwKarl",
+    "year": 2025,
+    "slug": "ionfwkarl",
+    "images": [
+      "img/ionfwkarl/01.jpg",
+      "img/ionfwkarl/02.jpg",
+      "img/ionfwkarl/03.jpg",
+      "img/ionfwkarl/04.jpg",
+      "img/ionfwkarl/05.jpg",
+      "img/ionfwkarl/06.jpg",
+      "img/ionfwkarl/07.jpg",
+      "img/ionfwkarl/08.jpg",
+      "img/ionfwkarl/09.jpg",
+      "img/ionfwkarl/10.jpg",
+      "img/ionfwkarl/11.jpg",
+      "img/ionfwkarl/12.jpg"
+    ]
+  },
+  {
+    "title": "Rowenne",
+    "year": 2024,
+    "slug": "rowenne",
+    "images": [
+      "img/rowenne/01.jpg",
+      "img/rowenne/02.jpg",
+      "img/rowenne/03.jpg",
+      "img/rowenne/04.jpg",
+      "img/rowenne/05.jpg",
+      "img/rowenne/06.jpg",
+      "img/rowenne/07.jpg",
+      "img/rowenne/08.jpg",
+      "img/rowenne/09.jpg",
+      "img/rowenne/10.jpg",
+      "img/rowenne/11.jpg",
+      "img/rowenne/12.jpg"
+    ]
+  },
+  {
+    "title": "Diego",
+    "year": 2024,
+    "slug": "faces",
+    "images": []
+  },
+  {
+    "title": "Teniola",
+    "year": 2025,
+    "slug": "teniola",
+    "images": [
+      "img/teniola/01.jpg",
+      "img/teniola/02.jpg",
+      "img/teniola/03.jpg",
+      "img/teniola/04.jpg",
+      "img/teniola/05.jpg",
+      "img/teniola/06.jpg",
+      "img/teniola/07.jpg",
+      "img/teniola/08.jpg",
+      "img/teniola/09.jpg",
+      "img/teniola/10.jpg"
+    ]
+  },
+  {
+    "title": "Patta",
+    "year": 2024,
+    "slug": "g",
+    "images": [
+      "img/g/01.jpg",
+      "img/g/02.jpg",
+      "img/g/03.jpg",
+      "img/g/04.jpg",
+      "img/g/05.jpg",
+      "img/g/06.jpg",
+      "img/g/07.jpg",
+      "img/g/08.jpg",
+      "img/g/09.jpg",
+      "img/g/10.jpg",
+      "img/g/11.jpg",
+      "img/g/12.jpg"
+    ]
+  },
+  {
+    "title": "Charlotte",
+    "year": 2024,
+    "slug": "charlotte",
+    "images": [
+      "img/charlotte/01.jpg",
+      "img/charlotte/02.jpg",
+      "img/charlotte/03.jpg",
+      "img/charlotte/04.jpg",
+      "img/charlotte/05.jpg",
+      "img/charlotte/06.jpg",
+      "img/charlotte/07.jpg",
+      "img/charlotte/08.jpg",
+      "img/charlotte/09.jpg",
+      "img/charlotte/10.jpg",
+      "img/charlotte/11.jpg",
+      "img/charlotte/12.jpg"
+    ]
+  },
+  {
+    "title": "Faces",
+    "year": 2024,
+    "slug": "its",
+    "images": [
+      "img/its/01.jpg",
+      "img/its/02.jpg",
+      "img/its/03.jpg",
+      "img/its/04.jpg",
+      "img/its/05.jpg",
+      "img/its/06.jpg",
+      "img/its/07.jpg",
+      "img/its/08.jpg",
+      "img/its/09.jpg",
+      "img/its/10.jpg",
+      "img/its/11.jpg",
+      "img/its/12.jpg"
+    ]
+  },
+  {
+    "title": "Montell",
+    "year": 2024,
+    "slug": "hi",
+    "images": [
+      "img/hi/01.jpg",
+      "img/hi/02.jpg",
+      "img/hi/03.jpg",
+      "img/hi/04.jpg",
+      "img/hi/05.jpg"
+    ]
+  },
+  {
+    "title": "Studio Sessions",
+    "year": 2024,
+    "slug": "studio-sessions",
+    "images": []
+  },
+  {
+    "title": "Creative Faces",
+    "year": 2024,
+    "slug": "creative-faces",
+    "images": []
+  },
+  {
+    "title": "Tumi",
+    "year": 2024,
+    "slug": "tumi",
+    "images": [
+      "img/tumi/01.jpg",
+      "img/tumi/02.jpg",
+      "img/tumi/03.jpg",
+      "img/tumi/04.jpg",
+      "img/tumi/05.jpg",
+      "img/tumi/06.jpg",
+      "img/tumi/07.jpg",
+      "img/tumi/08.jpg",
+      "img/tumi/09.jpg",
+      "img/tumi/10.jpg",
+      "img/tumi/11.jpg",
+      "img/tumi/12.jpg"
+    ]
+  },
+  {
+    "title": "kevin & Len",
+    "year": 2024,
+    "slug": "kevin-len",
+    "images": [
+      "img/kevin-len/01.jpg",
+      "img/kevin-len/02.jpg",
+      "img/kevin-len/03.jpg",
+      "img/kevin-len/04.jpg",
+      "img/kevin-len/05.jpg",
+      "img/kevin-len/06.jpg",
+      "img/kevin-len/07.jpg",
+      "img/kevin-len/08.jpg",
+      "img/kevin-len/09.jpg",
+      "img/kevin-len/10.jpg",
+      "img/kevin-len/11.jpg",
+      "img/kevin-len/12.jpg"
+    ]
+  },
+  {
+    "title": "Videos",
+    "year": 2024,
+    "slug": "vdeos",
+    "images": [
+      "img/vdeos/01.jpg",
+      "img/vdeos/02.jpg",
+      "img/vdeos/03.jpg",
+      "img/vdeos/04.jpg",
+      "img/vdeos/05.jpg",
+      "img/vdeos/06.jpg",
+      "img/vdeos/07.jpg"
+    ],
+    "videos": [
+      "video/video-01.mp4"
+    ]
+  }
+]
